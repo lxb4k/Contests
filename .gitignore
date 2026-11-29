@@ -1,0 +1,9 @@
+build/*
+!build/.gitkeep
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dylib
