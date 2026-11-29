@@ -29,6 +29,7 @@ void print(T value, std::string end="\n"){
     std::cout << value << end;
 }
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 void print(Complex c, std::string end="\n"){
     std::cout << c.re << (c.im >= 0 ? "+" : "") << c.im << "j" << end;
 }
@@ -41,6 +42,7 @@ void print(const std::vector<T>& v, std::string end="\n"){
     }
     std::cout << "]" << end;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 template<typename T1, typename T2>
 void print(T1 value1, T2 value2, std::string sep=" ", std::string end="\n"){

@@ -2,6 +2,7 @@
  Возможная блок-схема:
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <cmath>
 
@@ -13,3 +14,4 @@ int main() {
     std:: cout << std::max(m, h) << std::endl;
     return 0;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

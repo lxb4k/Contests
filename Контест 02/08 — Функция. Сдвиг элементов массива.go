@@ -6,6 +6,7 @@
 package main
 import "fmt"
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
  
 func shift(data []int, steps int) {
 	n := len(data)
@@ -29,6 +30,7 @@ func shift(data []int, steps int) {
 	copy(data, result)
 }
  
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main(){
     var steps int

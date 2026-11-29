@@ -14,6 +14,7 @@
 
 #include <iostream>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 class Vector;
 
 class Point {
@@ -38,6 +39,7 @@ void Point::move(const Vector& dir) {
     x += dir.x;
     y += dir.y;
 };
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     int x1, y1, x2, y2, x3, y3;

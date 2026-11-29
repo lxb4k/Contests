@@ -1,6 +1,7 @@
 /*Язык С++. Вычислите приближённое значение числа $\pi$ по формуле: $\pi \approx {\sqrt {12}}\,\left(1-{\frac {1}{3\cdot 3}}+{\frac {1}{5\cdot 3^{2}}}-{\frac {1}{7\cdot 3^{3}}}+{\frac {1}{9\cdot 3^{4}}}-{\frac {1}{11\cdot 3^{5}}} \right)$
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <cmath>
 
@@ -15,3 +16,4 @@ int main() {
     std:: cout << pi << std:: endl;
     return 0;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

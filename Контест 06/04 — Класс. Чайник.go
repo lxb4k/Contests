@@ -34,6 +34,7 @@ func NewQueue() *Queue {
     return &Queue{}
 }
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 type Water struct {
 	temp int
 }
@@ -57,6 +58,7 @@ func (t *Teapot) is_boiling() bool {
 func (t *Teapot) heat_up(d int) {
 	t.water.temp += d
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main(){
     var temperature, count int

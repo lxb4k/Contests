@@ -18,6 +18,7 @@
 #include <iostream>
 #include <vector>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 std::vector<int> range(int start, int stop, int step) {
     std::vector<int> result;
     if (step == 0) return result;
@@ -37,6 +38,7 @@ std::vector<int> range(int start, int stop) {
 std::vector<int> range(int stop) {
     return range(0, stop, 1);
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 long long sum(const std::vector<int>& nums){
     long long sum = 0;

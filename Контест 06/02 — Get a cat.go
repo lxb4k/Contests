@@ -14,6 +14,7 @@ import (
     "math/rand"
 )
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 type Cat struct {
 	alive bool
 }
@@ -28,6 +29,7 @@ func (b Box) open() Cat {
 	alive := rand.Intn(2) == 1
 	return Cat{alive: alive}
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 // Пример запуска из условия
 func main() {

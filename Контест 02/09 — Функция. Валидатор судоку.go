@@ -9,6 +9,7 @@ import "fmt"
 const rows int = 9
 const cols int = 9
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 func isValidSudoku(bord [rows][cols]int) bool {
 	for i := 0; i < 9; i++ {
 		seen := map[int]bool{}
@@ -30,6 +31,7 @@ func isValidSudoku(bord [rows][cols]int) bool {
 	}
    return true
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main() {
     var bord [rows][cols]int

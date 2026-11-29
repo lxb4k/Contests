@@ -32,6 +32,7 @@ int main() {
 }
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <fstream>
 #include <map>
@@ -71,3 +72,4 @@ int main() {
     cout << endl;
     return 0;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

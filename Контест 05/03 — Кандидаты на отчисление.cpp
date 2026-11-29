@@ -33,6 +33,7 @@ struct Student {
     std::vector<Course> courses;
 };
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <sstream>
 
 Student make_student(std::string s) {
@@ -68,6 +69,7 @@ void print(const std::vector<Student>& students) {
         std::cout << "- " << s.name << "\n";
     }
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

@@ -15,6 +15,7 @@ import (
     "os"
 )
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 import (
 	"strings"
 	"unicode"
@@ -37,6 +38,7 @@ func isPalindrome(n string) bool {
 	}
 	return true
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main() {
     line, _  := bufio.NewReader(os.Stdin).ReadString('\n')

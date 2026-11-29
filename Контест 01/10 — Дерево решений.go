@@ -21,6 +21,7 @@
 Да	 Да	 Да	 Утка
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 package main
 
 import "fmt"
@@ -42,3 +43,4 @@ func main() {
 	key := a + " " + b +  " " + c
 	fmt.Println(animals[key])
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

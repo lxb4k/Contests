@@ -9,6 +9,7 @@
 #include <iostream>
 #include <iomanip>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cmath>
 
 double triangle_area(double a, double b, double c) {
@@ -27,6 +28,7 @@ double triangle_area(double x1, double y1, double x2, double y2, double x3, doub
     }
     return S;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

@@ -9,6 +9,7 @@
 #include <iostream>
 #include <deque>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 class Water {
 private:
     int temp;
@@ -38,6 +39,7 @@ public:
         water.add(d);
     }
 };
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

@@ -12,6 +12,7 @@
 #include <iostream>
 #include <vector>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cmath>
 
 class Shape {
@@ -58,6 +59,7 @@ class Triangle : public Shape {
                 return a + b + c;
             }
 };
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     int momentum;

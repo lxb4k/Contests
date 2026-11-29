@@ -11,6 +11,7 @@
 28 -> AB
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 using namespace std;
 
@@ -28,3 +29,4 @@ int main() {
     cout << res << endl;
     return 0;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

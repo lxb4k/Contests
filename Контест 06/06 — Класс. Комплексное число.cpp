@@ -21,6 +21,7 @@
 #include <iostream>
 #include <string>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <string>
 #include <sstream>
@@ -69,6 +70,7 @@ std::ostream& operator<<(std::ostream& out, const Complex& num) {
         << (num.im == 0.0 ? 0.0 : num.im) << 'j';
     return out;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

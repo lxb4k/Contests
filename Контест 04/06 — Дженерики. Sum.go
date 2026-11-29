@@ -5,6 +5,7 @@ package main
 
 import "fmt"
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 func sum[T int | string](s []T) T {
     var result T
     for _, v := range s {
@@ -12,6 +13,7 @@ func sum[T int | string](s []T) T {
     }
     return result
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main() {
     var n int

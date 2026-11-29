@@ -9,6 +9,7 @@
 
 #include <iostream>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cstdlib>
 #include <ctime>
 
@@ -30,6 +31,7 @@ public:
         return Cat(status);
     }
 };
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 // Пример запуска из условия
 int main() {

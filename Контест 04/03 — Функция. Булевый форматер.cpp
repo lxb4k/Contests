@@ -9,6 +9,7 @@
 #include <iostream>
 #include <string>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 template <typename T>
 T formatter(T value) {
     return value;
@@ -17,6 +18,7 @@ T formatter(T value) {
 std::string formatter(bool value) {
     return value ? "true" : "false";
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

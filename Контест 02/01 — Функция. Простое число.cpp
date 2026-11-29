@@ -5,6 +5,7 @@
 
 #include <iostream>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cmath>
 
 int is_prime(int n) {
@@ -15,6 +16,7 @@ int is_prime(int n) {
     }
     return true;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     int number;

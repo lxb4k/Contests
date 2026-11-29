@@ -29,6 +29,7 @@ struct Complex{
   double im;  // Мнимая часть
 };
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <string>
 #include <sstream>
 #include <cctype>
@@ -102,6 +103,7 @@ void print(Complex c) {
     }
 
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

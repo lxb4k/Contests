@@ -13,6 +13,7 @@ public:
     }
 };
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cstring>
 
 int hack_it(Keeper keeper) {
@@ -21,6 +22,7 @@ int hack_it(Keeper keeper) {
     std::memcpy(&result, bytes + sizeof(int), sizeof(int));
 	return result;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     Keeper keeper;

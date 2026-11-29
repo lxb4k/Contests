@@ -20,6 +20,7 @@ auto[lcm, c, d] = find_lcm(a, b);
 #include <iostream>
 #include <tuple>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <numeric>
 
 std::tuple<int, int> reduce(int a, int b) {
@@ -33,6 +34,7 @@ std::tuple<int, int, int> find_lcm(int n1, int n2) {
     int c2 = lcm / n2;
     return {lcm, c1, c2};
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main() {
     int m1, n1, m2, n2;

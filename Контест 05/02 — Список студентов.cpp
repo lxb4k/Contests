@@ -24,6 +24,7 @@ struct Student {
     std::string group;
 };
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <vector>
 #include <string>
@@ -59,6 +60,7 @@ void print(const std::vector<Student>& students) {
         std::cout << "- " << students[i].name << "\n";
     }
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

@@ -14,6 +14,7 @@
 #include "json.hpp"
 using json = nlohmann::json;
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <cmath>
 
 class Point {
@@ -54,6 +55,7 @@ public:
         y_val = r * std::sin(a);
     }
 };
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     double x, y;

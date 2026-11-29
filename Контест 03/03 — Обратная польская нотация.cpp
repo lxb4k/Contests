@@ -8,6 +8,7 @@
 Преобразуйте это выражение в обратную польскую нотацию.
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <string>
 using namespace std;
@@ -75,3 +76,4 @@ int main() {
     out.pop_back();
     cout << out;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

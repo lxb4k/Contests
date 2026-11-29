@@ -10,6 +10,7 @@
 #include <string>
 #include <vector>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 template <typename T>
 T sum(const std::vector<T>& v) {
     T result = T();
@@ -18,6 +19,7 @@ T sum(const std::vector<T>& v) {
     }
     return result;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main()
 {

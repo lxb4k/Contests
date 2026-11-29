@@ -8,6 +8,7 @@
 #include <vector>
 #include <string>
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 bool compare(const std::string& a, const std::string& b) {
     int onesA = std::count(a.begin(), a.end(), '1');
     int onesB = std::count(b.begin(), b.end(), '1');
@@ -16,6 +17,7 @@ bool compare(const std::string& a, const std::string& b) {
     if (a.size() != b.size()) return a.size() < b.size();
     return a < b;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 int main(){
     int count;

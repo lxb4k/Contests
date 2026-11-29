@@ -12,6 +12,7 @@ package main
 
 import "fmt"
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 func fill(field [][]int) {
 	rows := len(field)
 	if rows == 0 {
@@ -40,6 +41,7 @@ func fill(field [][]int) {
 		}
 	}
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main() {
     var rows, cols int

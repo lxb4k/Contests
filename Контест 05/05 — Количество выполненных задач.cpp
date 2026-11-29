@@ -52,6 +52,7 @@ using json = nlohmann::json;
 После загрузки данных из файла вы получите объект с которым можно работать как со словарём или массивом (примеры)
 */
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 #include <iostream>
 #include <fstream>
 #include "json.hpp"
@@ -80,3 +81,4 @@ int main() {
     std::cout << completed_count << std::endl;
     return 0;
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====

@@ -7,6 +7,7 @@ package main
 
 import "fmt"
 
+// ===== НАЧАЛО РЕШЕНИЯ =====
 func FindIndex[T comparable](s []T, value T) []int {
     var result []int
     for i, v := range s {
@@ -16,6 +17,7 @@ func FindIndex[T comparable](s []T, value T) []int {
     }
     return result
 }
+// ===== КОНЕЦ РЕШЕНИЯ =====
 
 func main(){
     var count int
